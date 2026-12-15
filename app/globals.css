@@ -222,10 +222,16 @@ button { font: inherit; }
   *,*::before,*::after { scroll-behavior:auto !important;animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important; }
 }
 
-.gooey-toolbar { position: fixed; z-index: 40; right: max(28px,calc((100vw - 1180px)/2)); bottom: 28px; width: 60px; height: 60px; }
-.gooey-filter { position:absolute; width:0; height:0; }
-.gooey-actions { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; filter:url(#portfolio-goo); }
-.gooey-trigger,.gooey-action { display:grid;place-items:center;width:48px;height:48px;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);border-radius:50%;background:linear-gradient(145deg,#9b88ff,#6854d5);color:white;box-shadow:0 10px 30px rgba(104,84,213,.32);cursor:pointer; }
-.gooey-trigger { position:relative;z-index:3; }
-.gooey-action { position:absolute;z-index:2;background:var(--surface);color:var(--accent);border-color:var(--line); }
-@media (max-width:680px) { .gooey-toolbar { right:18px;bottom:18px; } }
+
+.contact-toolbar { display:flex; align-items:center; justify-content:space-between; gap:28px; margin:0 0 34px; padding:18px 22px; border:1px solid var(--line); border-radius:18px; background:color-mix(in srgb,var(--surface) 82%,transparent); backdrop-filter:blur(18px); }
+.contact-toolbar > .eyebrow { white-space:nowrap; }
+.contact-toolbar > div { min-height:190px; flex:1; display:flex; align-items:center; justify-content:center; }
+.contact-toolbar button { cursor:pointer; }
+.contact-toolbar button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+.portfolio-dock { position:fixed !important; z-index:60; left:50%; bottom:max(18px,env(safe-area-inset-bottom)); transform:translateX(-50%); border:1px solid var(--line); box-shadow:0 16px 60px rgba(0,0,0,.24); backdrop-filter:blur(20px); }
+.portfolio-dock button { cursor:pointer; }
+@media (max-width:680px) {
+  .contact-toolbar { align-items:flex-start; flex-direction:column; gap:12px; padding:16px; }
+  .contact-toolbar > div { width:100%; min-height:190px; }
+  .portfolio-dock { bottom:max(12px,env(safe-area-inset-bottom)); transform:translateX(-50%) scale(.82); transform-origin:bottom center; }
+}
