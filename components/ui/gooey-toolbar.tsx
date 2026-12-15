@@ -2,7 +2,7 @@
 
 import { type ClassValue, clsx } from "clsx";
 import { AnimatePresence, motion } from "motion/react";
-import { Github, Linkedin, Mail, Globe, BriefcaseBusiness, Code2, FileText, UserRound } from "lucide-react";
+import { Github, Code2, Globe, BriefcaseBusiness, UserRound, Mail } from "lucide-react";
 import { type CSSProperties, useEffect, useRef, useState } from "react";
 
 import { twMerge } from "tailwind-merge";
@@ -45,16 +45,16 @@ const blobClass =
 
 const peelActions: GooeyItem[] = [
   { id: "github", label: "GitHub", icon: Github, href: "https://github.com/vijayram77" },
-  { id: "linkedin", label: "LinkedIn", icon: Linkedin, href: "https://www.linkedin.com/" },
-  { id: "email", label: "Email", icon: Mail, href: "mailto:" },
-  { id: "website", label: "Portfolio", icon: Globe, href: "https://vijayram.vercel.app/" },
+  { id: "codebuddy", label: "CodeBuddy AI", icon: Code2, href: "https://codebuddyai.vercel.app/" },
+  { id: "projects", label: "Projects", icon: BriefcaseBusiness, href: "#work" },
+  { id: "contact", label: "Contact", icon: Mail, href: "#contact" },
 ];
 
 const amoebaTools: GooeyItem[] = [
   { id: "about", label: "About", icon: UserRound, href: "#about" },
   { id: "work", label: "Projects", icon: BriefcaseBusiness, href: "#work" },
   { id: "skills", label: "Skills", icon: Code2, href: "#skills" },
-  { id: "experience", label: "Experience", icon: FileText, href: "#experience" },
+  { id: "experience", label: "Experience", icon: BriefcaseBusiness, href: "#experience" },
 ];
 
 function getArcPoint(
