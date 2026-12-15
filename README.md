@@ -1,6 +1,6 @@
 # Vijay Ram — Portfolio
 
-A modern, responsive developer portfolio built with Next.js, TypeScript, Tailwind CSS v4, Motion, and Skecher UI components.
+A modern, responsive developer portfolio built with Next.js, TypeScript, Tailwind CSS v4, Motion, and a design inspired by Skecher UI.
 
 ## Getting started
 
@@ -16,17 +16,13 @@ Open http://localhost:3000.
 - Next.js App Router + TypeScript
 - Tailwind CSS v4
 - Motion for React
-- next-themes for dark/light mode
-- Skecher UI motion components (Scroll Reveal Text and Morphing Action Dock)
-
-## Skecher UI
-
-The motion components are integrated from the Skecher UI registry and adapted to the portfolio's design tokens. Registry: https://skecher-ui.com/docs
+- next-themes for persistent dark/light mode
+- Skecher UI-inspired motion, liquid surfaces, and interaction patterns
 
 ## Deploy
 
 Import this repository into Vercel. The project uses the default Next.js build settings.
 
-## Personal details to verify before publishing
+## Before publishing
 
-Review the contact email, resume URL, and any project links in `app/page.tsx` before sharing the portfolio publicly.
+Check the project descriptions and add your preferred public email / LinkedIn / resume link when ready. No unverified contact details are included.
