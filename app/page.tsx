@@ -9,7 +9,8 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useState } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { ScrollReveal } from "@/components/scroll-reveal";
-import { GooeyToolbar } from "@/components/gooey-toolbar";
+import { GooeyToolbar } from "@/components/ui/gooey-toolbar";
+import { PortfolioDock } from "@/components/portfolio-dock";
 
 const projects = [
   {
@@ -194,7 +195,8 @@ export default function Home() {
           <div className="contact-decoration"><span>LET&apos;S<br />BUILD.</span><ArrowUpRight size={32} /></div>
         </section>
 
-        <GooeyToolbar />
+        <div className="contact-toolbar"><span className="eyebrow">QUICK LINKS</span><GooeyToolbar variant="peel" showVariantToggle={false} /></div>
+        <PortfolioDock />
         <footer className="site-footer"><a className="brand" href="#home"><span className="brand-mark">V<span>.</span></span><span className="brand-name">vijayram<span className="brand-muted">.dev</span></span></a><span>Designed & built with care · 2026</span><a href="#home">Back to top ↑</a></footer>
       </div>
     </main>
